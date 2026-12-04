@@ -1,0 +1,13 @@
+{
+  "name": "vite-module-runner-stale-accept-callbacks",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node --expose-gc repro.mjs vite-841",
+    "repro:8.3.8": "node --expose-gc repro.mjs vite-838"
+  },
+  "dependencies": {
+    "vite-838": "npm:vite@8.3.8",
+    "vite-841": "npm:vite@8.4.1"
+  }
+}
